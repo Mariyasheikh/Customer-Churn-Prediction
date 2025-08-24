@@ -41,7 +41,7 @@ These insights help companies create better **retention strategies**.
  ┗ 📂 notebooks/            # Jupyter notebooks for EDA & model training
 
  # Clone the repository  
-git clone https://github.com/your-username/customer-churn-app.git  
+git clone https://github.com/Mariyasheikh/customer-churn-app.git  
 
 # Move into the project folder  
 cd customer-churn-app  
